@@ -163,7 +163,9 @@ To assess whether communication types are related:
 
 *   Activity was aggregated **per grid square**
 *   Correlation was computed between total SMS and total calls
+
 ![SMS volume and Call volume Corr](./IMGs/SMS%20volume%20and%20Call%20volume.png)
+
  **Strong positive correlation (≈ 0.9862)**
 
 This indicates that grids with high SMS usage also tend to have high call volumes.
