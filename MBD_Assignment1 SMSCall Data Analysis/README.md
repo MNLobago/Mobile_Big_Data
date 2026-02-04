@@ -5,7 +5,7 @@
 
 **Dataset:** Telecom Italia – SMS, Call, Internet Activity (Milan)  
 **Period analyzed:** November 2, 4, and 6, 2013  
-**Author:** *\Moan Lobago*
+**Author:** *Moan Lobago*
 
 ***
 
@@ -141,7 +141,7 @@ Results show that **the majority of total mobile activity occurs during daytime*
 ### 5.5 Domestic vs International Activity
 
 Italy was identified using country code **39**.
-
+![International vs domestic](./IMGs/International%20vs%20domestic.png)
 Two categories were compared:
 
 *   **Domestic:** Italian traffic
@@ -163,8 +163,8 @@ To assess whether communication types are related:
 
 *   Activity was aggregated **per grid square**
 *   Correlation was computed between total SMS and total calls
-
- **Strong positive correlation (≈ 0.99)**
+![SMS volume and Call volume Corr](./IMGs/SMS%20volume%20and%20Call%20volume.png)
+ **Strong positive correlation (≈ 0.9862)**
 
 This indicates that grids with high SMS usage also tend to have high call volumes.
 
